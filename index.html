@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>365 Dias com Deus e com Você 💖</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: #fff0f5;
+      color: #333;
+      text-align: center;
+      padding: 40px;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      color: #d63384;
+      font-size: 2rem;
+    }
+    .verse {
+      font-size: 1.2rem;
+      margin: 30px 0 10px;
+      font-style: italic;
+    }
+    .summary {
+      font-size: 1rem;
+      color: #555;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💖 365 Dias com Deus e com Você 💖</h1>
+    <div id="verse" class="verse">Carregando versículo...</div>
+    <div id="summary" class="summary"></div>
+    <footer>Com amor, Danilo 💌</footer>
+  </div>  <script>
+    const verses = [
+      {
+        text: "O Senhor é o meu pastor; nada me faltará. (Salmos 23:1)",
+        summary: "Deus cuida de tudo que precisamos, assim como eu quero cuidar de você."
+      },
+      {
+        text: "Tudo posso naquele que me fortalece. (Filipenses 4:13)",
+        summary: "Com fé, superamos qualquer desafio — juntos."
+      },
+      {
+        text: "O amor é paciente, o amor é bondoso. (1 Coríntios 13:4)",
+        summary: "Nosso amor cresce quando há paciência e carinho."
+      },
+      // Aqui colocaremos os 365 versículos
+    ];
+
+    const startDate = new Date("2025-01-01");
+    const today = new Date();
+    const diffDays = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+    const index = diffDays % verses.length;
+
+    const verse = verses[index];
+    document.getElementById("verse").innerText = verse.text;
+    document.getElementById("summary").innerText = verse.summary;
+  </script></body>
+</html>
